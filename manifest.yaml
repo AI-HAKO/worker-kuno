@@ -1,0 +1,13 @@
+name: worker-kuno
+version: 0.1.0
+type: worker
+description: "Arbeitspferd für Kuno: Python mit music21 (MusicXML lesen), tinysoundfont (Klang aus SoundFonts), lameenc (MP3) und numpy; der Code liegt im Skill"
+requires:
+  aibos: ">=0.7,<0.8"
+worker:
+  kind: python
+  requirements: worker/requirements.lock
+  programs: []
+  python: kuno-python
+  check: kuno-python -c "import music21, tinysoundfont, lameenc, numpy"
+license: Apache-2.0

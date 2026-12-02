@@ -1,0 +1,9 @@
+# Quelle für worker/requirements.lock (nicht ausgewertet).
+# Aufgelöst in einem frischen venv mit python 3.14:
+#   pip install music21==10.5.2 numpy lameenc; pip install --no-deps tinysoundfont==0.3.7
+# danach mit tools/lock.py aus `pip freeze` erzeugt (Hashes aller Dateien auf PyPI).
+# Ohne pyaudio: tinysoundfont braucht es nur für die Echtzeit-Ausgabe; Kuno rechnet offline.
+music21==10.5.2
+numpy
+lameenc
+tinysoundfont==0.3.7
