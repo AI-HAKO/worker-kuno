@@ -1,6 +1,6 @@
 # worker-kuno
 
-Arbeitspferd von AIbex AIBOS (Typ `worker`, `kind: python`, Version 0.1.0) für den Assistenten Kuno: ein Python mit
+Arbeitspferd von AIbex AIBOS (Typ `worker`, `kind: script`, Version 0.1.0) für den Assistenten Kuno: ein Python mit
 
 | Paket | Zweck |
 |---|---|
@@ -11,7 +11,7 @@ Arbeitspferd von AIbex AIBOS (Typ `worker`, `kind: python`, Version 0.1.0) für 
 
 26 Pakete aus PyPI, installiert mit Hashes, ohne `pyaudio`. Das Paket bringt keinen eigenen Code mit; den liefert Kunos Skill `kuno-stimmen`.
 
-`tinysoundfont` gibt es für Python 3.14 nur als Quellpaket. Das setup baut es deshalb beim Einrichten; dafür müssen die Xcode Command Line Tools installiert sein (`xcode-select --install`).
+`tinysoundfont` gibt es für Python 3.14 nur als Quellpaket. Das setup (ein venv mit dem neuesten `python3.14` … `python3.11` im `PATH`) baut es deshalb beim Einrichten; dafür müssen die Xcode Command Line Tools installiert sein (`xcode-select --install`).
 
 ## Holen
 

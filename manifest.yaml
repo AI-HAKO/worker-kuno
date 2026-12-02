@@ -5,9 +5,9 @@ description: "Arbeitspferd für Kuno: Python mit music21 (MusicXML lesen), tinys
 requires:
   aibos: ">=0.7,<0.8"
 worker:
-  kind: python
-  requirements: worker/requirements.lock
-  programs: []
-  python: kuno-python
+  kind: script
+  setup: worker/setup.sh
+  remove: worker/remove.sh
+  programs: [kuno-python]
   check: kuno-python -c "import music21, tinysoundfont, lameenc, numpy"
 license: Apache-2.0
